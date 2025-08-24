@@ -1,0 +1,478 @@
+*{
+margin: 0px;
+padding: 0px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    align-items: center;
+    background-color: #002966;
+    color:white;
+    /*box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;*/
+    width: 100%;
+    position: fixed;
+    z-index: 2;
+}
+body{
+    background-color: white;
+}
+.tit a{
+    color: white;
+    text-decoration: none;
+}
+.navbar-links{
+    display: flex;
+    gap:10px;
+    margin-right:4%;
+}
+.navbar-links a{
+    text-decoration: none;
+    color: white;
+}
+.navbar-links a:hover{
+    background-color: white;
+    padding: 8px;
+    border-radius: 20px;
+    color: black ;
+}
+.conlis div{
+    border-radius: 10px;
+    width:18px;
+    height: 5px;
+    margin-top: 2px;
+    background-color: black;
+    display: none;
+}
+.conlis div:hover{
+    background-color: red;
+}
+
+.side-navbar{
+    background-color:skyblue ;
+    color: #002966;
+    width: 50%;
+    height: 695px;
+    position: absolute;
+    z-index: 3;
+    margin-left:-100%;
+    transition: 1s;
+}
+.side-navbar-link{
+    margin-top:25px;
+    margin-left: 20px;
+}
+.side-navbar-links a{
+    text-decoration: none;
+    color: black;
+}
+.navbar-close{
+    color:white;
+    margin-left: 95%;
+}
+.navbar-close:hover{
+    cursor: pointer;
+    color: black;
+    font-size: 20px;
+}
+/*Show page*/
+
+.show-container{
+    margin-top: 10px;
+    display: flex;
+    position: relative;
+    z-index:1 ;
+    margin-left: 10%;
+    margin-right: 10%;
+    align-items: center;
+    color: white;
+}
+.drink img{
+    width: 450px;
+    height: 500px;
+}
+.sho-btn1{
+    margin-top: 20px;
+    background-color: #002966;
+    border-radius: 20px;
+    padding: 8px;
+    border: none;
+    color: white;
+}
+.sho-btn2{
+    margin-top: 20px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 8px;
+    border: 1px solid;
+    color: #002966;
+    margin-left: 10px;
+}
+.sho-btn1:hover{
+    background-color: white;
+    border: 1px solid ;
+    color: #002966;
+}
+.sho-btn2:hover{
+    background-color: #002966;
+    border:none;
+    color: white;
+}
+
+/*  About Page*/
+.about-container{
+    margin-top: 0px;
+    display: flex;
+    position: relative;
+    z-index:1 ;
+    margin-left: 10%;
+    margin-right: 10%;
+    align-items: center;
+    color: black;
+    font-family: Times New Roman;
+    align-items:center ;
+    border-radius: 10px;
+    padding: 4%;
+}
+.logo img{
+    width: 450px;
+    height: 500px;
+}
+
+/*Offer container*/
+
+.offer-container {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-basis: 10%;
+    gap: 40px;
+    padding: 5px;
+}
+
+.div-h1 {
+    display: block;
+    color: black;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.box {
+    flex-basis: 220px;
+    width: 180px;
+    height: 330px;
+    background-color: #002966;
+    border-radius: 50px;
+    border: none;
+    margin-left: 10px;
+}
+
+.box-img {
+    margin-top: 10%;
+    margin-left: 25%;
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+    border: solid #FF9900 5px;
+
+}
+
+.box h4 {
+    color: white;
+    font-size: 15px;
+    margin-left: 40%;
+    margin-top: 10px;
+    font-style:oblique;
+    font-weight: bold;
+}
+
+.box h1 {
+    color: white;
+    margin-left: 35%;
+    margin-top: 3px;
+    font-size: 40px;
+    display: block;
+    font-style: italic;
+}
+
+.box button {
+    background-color: #FF9900;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: 27%;
+    margin-top: 15px;
+    display: flex;
+    color: black;
+}
+
+#ad-cart {
+    width: 15px;
+    height: 15px;
+    margin-left: 8px;
+}
+
+
+/* Footer */
+
+.footer-container{
+    margin-top: 30px;
+    background-color: #002966;
+    width: 100%;
+    height: 100%;
+}
+.inside-footer-container{
+    justify-content: space-around;
+    display: flex;
+    flex-basis: 30%;
+    margin-left: 10px;
+}
+
+.boba{
+    margin-top: 90px;
+    align-items: center;
+    width: 200px;
+    color: white;
+    height: 250px;
+    text-align: center;
+}
+.boba h2{
+    font-family:Brush Script MT;
+    color: yellow;
+}
+.boba p{
+    margin-top: 10px;
+}
+.detail{
+    padding-bottom: 20px;
+    text-align: center;
+    color: grey;
+}
+
+/* Menus*/
+
+.div-h2{
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.product-search {
+
+    display: flex;
+    align-items: center;
+}
+
+.product-search input {
+    width: 80%;
+    margin-left: 70px;
+    height: 30px;
+    padding: 10px;
+    border-radius: 30px;
+    background-color: transparent;
+    color: black;
+    border: solid 1px black;
+}
+
+.product-search input::placeholder {
+    color: black;
+}
+
+.product-search img {
+    width: 30px;
+    height: 30px;
+    margin-left: -50px;
+}
+
+.menus-container {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-basis: 20%;
+    gap: 40px;
+    padding: 10px;
+}
+
+.menus-container {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-basis: 20%;
+    gap: 40px;
+    padding: 10px;
+}
+.box-menu-img {
+    margin-top: 10%;
+    margin-left: 25%;
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+    border: solid #03254c 5px;
+}
+
+.box h3 {
+    font-size: 25px;
+    padding-left: 32%;
+    color: white;
+}
+
+.box p {
+    padding: 10px;
+    color: white;
+    margin-left: 5px;
+}
+
+.box-menu-img:hover {
+    width: 105px;
+    height: 105px;
+}
+
+.rate h3 {
+    color: white;
+    margin-left: -25%;
+}
+
+.rate {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.rate p {
+    margin-top: 3px;
+}
+
+.rate button {
+    border-radius: 50%;
+    background-color: #FF9900;
+}
+
+.rate img {
+    width: 22px;
+    height: 22px;
+}
+
+/*Gallery */
+.products {
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.product-box {
+    flex-basis: 20%;
+    margin-left: 8%;
+}
+.product-box :hover{
+    cursor:grab;
+}
+
+.product-box img {
+    border-radius: 10px;
+}
+.product-box img:hover{
+    width:210px;
+    height:260px;
+}
+
+/* login Page*/
+.login-container{
+    flex-basis: 100%;
+    display: flex;
+    width: 70%;
+    height:450px;
+    margin-left: 15%;
+    border-radius: 10px;
+    background-color: white;
+    border: solid 1px #002966;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+}
+.login{
+    width: 50%;
+    height: 100%;
+    margin-left:0% ;
+    background-color:#002966;
+    border-radius: 10px;
+}
+.login-logo{
+    width: 100%;
+    height: 100%;
+    margin-top: 5%;
+    margin-left: 2.5%;
+}
+.login-form{
+    margin-top:3%;
+    margin-left: 2%;
+}
+.login-form input{
+    padding: 2%;
+    margin-top: 10%;
+    margin-left: 18%;
+    width: 110%;
+    height: 25px;
+    border-radius: 5px;
+    border: 1px solid black;
+    color: black;
+    background-color: rgb(240, 234, 234);
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+    border: none;
+}
+.login-form input:hover{
+    border-top:none;
+    border-left: none;
+    border-right: none;
+}
+.login-form p{
+    margin-top: 15%;
+    margin-left: 18%;
+}
+.login-form h1{
+    margin-left: 55%;
+}
+.login-btn{
+    padding: 2%;
+    margin-top: 20%;
+    margin-left: 20%;
+    width: 110%;
+    background-color: white;
+    color: black;
+    height: 25px;
+    border-radius:10px;
+    border: solid 1px black;
+}
+.login-btn:hover{
+    background-color: #002966;
+    color: white;
+    cursor: pointer;
+}
+
+
+@media screen and (max-width:700px){
+    .navbar-link{
+        display:none;
+    }
+    .navbar-links{
+        display: block;
+    }
+    .conlis div{
+        display: block;
+    }
+    .drink img{
+        display: none;
+    }
+    .logo img{
+        display: none;
+    }  
+}
+@media screen and (max-width:800px) {
+    .login{
+        display: none;
+    }
+    
+}
